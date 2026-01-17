@@ -1,0 +1,13 @@
+{
+    "model_name" : "resnet18",
+    "no_models" : 20,
+    "type" : "cifar100",
+    "global_rounds" : 200,
+    "local_epochs": 20,
+    "k" : 4,
+    "batch_size" : 64,
+    "lr" : 0.001,
+    "momentum" : 0.0001,
+    "lambda" : 0.1
+  }
+  
